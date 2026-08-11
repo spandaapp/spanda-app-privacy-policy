@@ -73,12 +73,12 @@
 <body>
 <main>
     <h1>Privacy Policy</h1>
-    <p class="meta"><strong>App:</strong> Spanda &nbsp;|&nbsp; <strong>Last updated:</strong> July 13, 2026</p>
+    <p class="meta"><strong>App:</strong> Spanda &nbsp;|&nbsp; <strong>Last updated:</strong> August 12, 2026</p>
 
     <p>
         This Privacy Policy describes how Spanda (“we”, “us”, or “the app”) handles information when you use our
         Android application. Spanda is a personal alarm, practice tracker, smart timer, widget, and lunar calendar
-        companion published by Spanda app.
+        companion published by Sadhana Tools.
     </p>
     <p>
         By using Spanda, you agree to this policy. If you do not agree, please do not use the app.
@@ -90,7 +90,11 @@
         <li>We do <strong>not</strong> operate a user account system or backend server for your personal data.</li>
         <li>We do <strong>not</strong> sell your data or show third-party ads.</li>
         <li>We do <strong>not</strong> embed third-party analytics or advertising SDKs.</li>
-        <li>Optional features (location, community data packs, in-app purchases) are described below.</li>
+        <li>Optional features (location, community data packs, in-app feedback, in-app purchases) are described below.</li>
+        <li><strong>Retention:</strong> we do not store or retain your personal data on any server we operate. Data
+            you create in Spanda is retained on your device only, for as long as you keep it. See
+            <a href="#data-retention">Data retention</a> for the full statement, including the two optional features
+            where you deliberately publish content.</li>
     </ul>
 
     <h2>Information stored on your device</h2>
@@ -108,14 +112,14 @@
         <li>Premium entitlement state derived from Google Play purchases</li>
     </ul>
     <p>
-        This information is not transmitted to Spanda app servers because we do not operate servers that
+        This information is not transmitted to Sadhana Tools servers because we do not operate servers that
         collect your personal app content.
     </p>
 
     <h2>Location information (optional)</h2>
     <p>
         If you grant location permission, Spanda uses your device’s location <strong>only on-device</strong> to
-        calculate sun and moon times for the calendar and related features. Location is not sent to Spanda app
+        calculate sun and moon times for the calendar and related features. Location is not sent to Sadhana Tools
         or used for advertising.
     </p>
     <p>
@@ -145,6 +149,22 @@
     </ul>
     <p>
         You are not required to use community data packs to use the core app.
+    </p>
+
+    <h2>In-app feedback (optional)</h2>
+    <p>
+        If you choose to report a bug or send a suggestion from inside the app, Spanda files a public issue on our
+        public GitHub repository containing:
+    </p>
+    <ul>
+        <li>The description you typed</li>
+        <li>A screenshot, only if you attach one (downscaled before it is sent)</li>
+        <li>Basic technical context: app version, Android version, and device manufacturer and model</li>
+    </ul>
+    <p>
+        We do not attach your name, email address, or any account identifier to the report. Because the issue is
+        public, please do not include personal or sensitive information in the description or screenshot. Sending
+        feedback is entirely optional and is never triggered automatically.
     </p>
 
     <h2>In-app purchases</h2>
@@ -182,25 +202,82 @@
         <li>We do not sell your personal information.</li>
         <li>We do not use your data for cross-app advertising profiles.</li>
         <li>We do not include third-party analytics or advertising SDKs in the app.</li>
-        <li>We do not require you to create an account with Spanda app.</li>
+        <li>We do not require you to create an account with Sadhana Tools.</li>
     </ul>
 
     <h2>Android backup</h2>
     <p>
         If you enable Android backup on your device, some app preferences may be included in your device’s
         encrypted backup to your Google account or OEM backup service, according to your system settings. We do
-        not control third-party backup providers.
+        not control third-party backup providers, and such backups are retained by that provider under its own
+        retention practices, not ours. You can turn device backup off, or delete existing backups, in your Android
+        or Google account settings.
     </p>
 
-    <h2>Data retention and deletion</h2>
+    <h2 id="data-retention">Data retention</h2>
     <p>
-        Data remains on your device until you delete it in the app, clear app storage, or uninstall Spanda.
-        Because we do not host your personal app data on our servers, uninstalling the app or clearing its
-        storage is the primary way to delete your on-device information.
+        <strong>Sadhana Tools does not store or retain your personal data on any server we operate.</strong> Spanda
+        has no user accounts and no backend database of your app content, so there is no server-side copy of your
+        alarms, practices, moods, timers, imported media, or location for us to keep, and no retention period for
+        us to apply to it.
     </p>
     <p>
-        If you published content to a community data pack repository, that content may remain in the public
-        repository until removed through the repository’s normal process.
+        Our retention practices for each category of data are as follows:
+    </p>
+    <ul>
+        <li>
+            <strong>App content on your device</strong> (alarms and chime schedules, smart timers, practice and
+            mood entries, calendar and widget preferences, alarm reliability diagnostics) — retained on your device
+            for as long as you choose to keep it. We never receive it, and it is erased when you delete it in the
+            app, clear the app’s storage, or uninstall Spanda.
+        </li>
+        <li>
+            <strong>Location</strong> — if you use device location, the most recent coordinates and the time they
+            were taken are saved on your device so the calendar can calculate sun and moon times without asking for
+            a fresh fix each time. Each update overwrites the previous one, so only the latest is kept. It is never
+            transmitted to us, and it is erased when you switch to a fixed location, clear the app’s storage, or
+            uninstall Spanda.
+        </li>
+        <li>
+            <strong>Audio and images you import</strong> — retained in the app’s storage until you remove them in
+            the app, clear the app’s storage, or uninstall Spanda.
+        </li>
+        <li>
+            <strong>Premium entitlement</strong> — the unlock state cached on your device is erased when you clear
+            storage or uninstall. The underlying purchase record is held by Google Play under Google’s own retention
+            practices, not ours.
+        </li>
+        <li>
+            <strong>Community data packs you publish</strong> — because publishing is how the feature works, pack
+            content you submit is retained indefinitely in the public GitHub repository and in its version history,
+            and remains visible to others until it is removed on request (see below).
+        </li>
+        <li>
+            <strong>In-app feedback you send</strong> — the issue text, any screenshot you attached, and the app and
+            device version details are retained indefinitely as a public GitHub issue so we can track and fix the
+            problem, until removed on request (see below).
+        </li>
+    </ul>
+    <p>
+        We do not keep server-side logs, backups, or archived copies of your app content, because we do not receive
+        it in the first place.
+    </p>
+
+    <h2>Deleting your data</h2>
+    <p>
+        Because your data lives on your device, you control its deletion directly:
+    </p>
+    <ul>
+        <li>Delete individual alarms, practices, timers, entries, or imported media inside the app at any time.</li>
+        <li>Clear the app’s storage (Android Settings → Apps → Spanda → Storage → Clear storage) to erase all
+            Spanda data on the device at once.</li>
+        <li>Uninstall Spanda to remove all of its on-device data.</li>
+    </ul>
+    <p>
+        For the two optional features where content is published publicly — community data packs and in-app
+        feedback — email <a href="mailto:spanda.apps@gmail.com">spanda.apps@gmail.com</a> to request removal, and
+        we will action reasonable requests within 30 days. Please identify the pack or issue concerned. Note that
+        others may already have downloaded or copied publicly published content, which we cannot recall.
     </p>
 
     <h2>Children’s privacy</h2>
